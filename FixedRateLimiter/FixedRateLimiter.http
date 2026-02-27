@@ -1,0 +1,6 @@
+@FixedRateLimiter_HostAddress = http://localhost:5234
+
+GET {{FixedRateLimiter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
